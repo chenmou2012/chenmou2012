@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="168" viewBox="0 0 420 168" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="420" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b101c"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif; }
+    @keyframes blink1 { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .dot { animation: blink1 2.4s ease-in-out infinite; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="418.5" height="166.5" rx="12" fill="url(#g1)" stroke="#233044" stroke-width="1.5"/>
+  <path d="M 1 12 Q 1 1 12 1 L 408 1 Q 419 1 419 12 L 419 32 L 1 32 Z" fill="#131926"/>
+  <rect x="12" y="0.75" width="396" height="2" fill="url(#accent1)"/>
+  <line x1="1" y1="32" x2="419" y2="32" stroke="#1f2a3d" stroke-width="1"/>
+
+  <circle cx="18" cy="17" r="4.5" fill="#ff5f56"/>
+  <circle cx="33" cy="17" r="4.5" fill="#ffbd2e"/>
+  <circle cx="48" cy="17" r="4.5" fill="#27c93f"/>
+  <text x="66" y="21" class="mono" font-size="11" fill="#8b949e">~/projects/Gal4Mac</text>
+
+  <rect x="334" y="8" width="72" height="18" rx="9" fill="#2a1610" stroke="#f97316" stroke-opacity="0.5"/>
+  <circle class="dot" cx="345" cy="17" r="3" fill="#f97316"/>
+  <text x="353" y="20.5" class="mono" font-size="9.5" font-weight="700" fill="#fdba74">MACOS</text>
+
+  <text x="20" y="60" class="mono" font-size="16" font-weight="700" fill="#f8fafc">
+    <tspan fill="#f97316">❯</tspan> Gal4Mac
+  </text>
+  <text x="398" y="59" text-anchor="end" class="mono" font-size="11" fill="#fbbf24">★ 1 · open ↗</text>
+
+  <text x="20" y="86" class="sans" font-size="12.5" fill="#cbd5e1">面向 macOS 的开源 Galgame 转译启动器</text>
+  <text x="20" y="106" class="mono" font-size="11" fill="#7d8590">SwiftUI + Wine/GPTK · Multi-engine &amp; CJK support</text>
+
+  <line x1="20" y1="126" x2="400" y2="126" stroke="#1e293b" stroke-width="1"/>
+
+  <circle cx="26" cy="146" r="5" fill="#f05138"/>
+  <text x="37" y="150" class="mono" font-size="11.5" font-weight="600" fill="#e2e8f0">Swift</text>
+
+  <rect x="92" y="136" width="64" height="20" rx="5" fill="#172033" stroke="#263348"/>
+  <text x="124" y="149.5" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">SwiftUI</text>
+
+  <rect x="164" y="136" width="76" height="20" rx="5" fill="#172033" stroke="#263348"/>
+  <text x="202" y="149.5" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">Wine/GPTK</text>
+
+  <rect x="248" y="136" width="66" height="20" rx="5" fill="#172033" stroke="#263348"/>
+  <text x="281" y="149.5" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">Galgame</text>
+</svg>

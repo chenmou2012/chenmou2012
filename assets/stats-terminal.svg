@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" fill="none">
+  <defs>
+    <linearGradient id="stBg" x1="0" y1="0" x2="860" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="stTop" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#00ff9c"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .label { font-size: 10.5px; fill: #7d8590; letter-spacing: 0.6px; }
+    .num { font-size: 22px; font-weight: 700; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .liveDot { animation: pulseDot 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Terminal Frame -->
+  <rect x="0.75" y="0.75" width="858.5" height="250.5" rx="14" fill="url(#stBg)" stroke="#233044" stroke-width="1.5"/>
+  <path d="M 1 14 Q 1 1 14 1 L 846 1 Q 859 1 859 14 L 859 36 L 1 36 Z" fill="#131926"/>
+  <rect x="14" y="0.75" width="832" height="2" fill="url(#stTop)"/>
+  <line x1="1" y1="36" x2="859" y2="36" stroke="#1f2a3d" stroke-width="1"/>
+
+  <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18.5" r="5.5" fill="#27c93f"/>
+  <text x="80" y="22.5" class="mono" font-size="12" fill="#94a3b8">
+    <tspan fill="#00ff9c">$</tspan> gh stats --user chenmou2012 --telemetry
+  </text>
+
+  <circle class="liveDot" cx="702" cy="18.5" r="3.5" fill="#00ff9c"/>
+  <text x="712" y="22" class="mono" font-size="10.5" fill="#64748b">sync: 2026-11-29 UTC</text>
+
+  <!-- Left Column: Telemetry Cards -->
+  <text x="28" y="64" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">▸ GITHUB TELEMETRY</text>
+
+  <!-- Cell 1: Public Repos -->
+  <rect x="28" y="76" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
+  <text x="42" y="98" class="mono label">PUBLIC REPOS</text>
+  <text x="42" y="130" class="mono num" fill="#00ff9c">7</text>
+  <text x="198" y="130" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">3 original</text>
+
+  <!-- Cell 2: Total Stars -->
+  <rect x="224" y="76" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
+  <text x="238" y="98" class="mono label">TOTAL STARS</text>
+  <text x="238" y="130" class="mono num" fill="#fbbf24">2</text>
+  <text x="394" y="130" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">★ earned</text>
+
+  <!-- Cell 3: Followers -->
+  <rect x="28" y="158" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
+  <text x="42" y="180" class="mono label">FOLLOWERS</text>
+  <text x="42" y="212" class="mono num" fill="#38bdf8">4</text>
+  <text x="198" y="212" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">9 following</text>
+
+  <!-- Cell 4: Account Uptime -->
+  <rect x="224" y="158" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
+  <text x="238" y="180" class="mono label">GITHUB UPTIME</text>
+  <text x="238" y="212" class="mono num" fill="#c084fc">1232d</text>
+  <text x="394" y="212" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">since 2023</text>
+
+  <!-- Center Vertical Divider -->
+  <line x1="428" y1="54" x2="428" y2="232" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right Column: Top Languages -->
+  <text x="446" y="64" class="mono" font-size="11.5" font-weight="700" fill="#00ff9c">▸ TOP LANGUAGES (ORIGINAL REPOS)</text>
+    <g transform="translate(446, 100)">
+      <circle cx="5" cy="-4" r="4" fill="#f05138"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Swift</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="188.2" height="12" rx="6" fill="#f05138" opacity="0.9">
+        <animate attributeName="width" from="0" to="188.2" dur="0.9s" begin="0.15s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">78.4%</text>
+    </g>
+    <g transform="translate(446, 128)">
+      <circle cx="5" cy="-4" r="4" fill="#38bdf8"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Python</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="27.6" height="12" rx="6" fill="#38bdf8" opacity="0.9">
+        <animate attributeName="width" from="0" to="27.6" dur="0.9s" begin="0.27s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">11.5%</text>
+    </g>
+    <g transform="translate(446, 156)">
+      <circle cx="5" cy="-4" r="4" fill="#a78bfa"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">C</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#a78bfa" opacity="0.9">
+        <animate attributeName="width" from="0" to="12.0" dur="0.9s" begin="0.39s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">5.0%</text>
+    </g>
+    <g transform="translate(446, 184)">
+      <circle cx="5" cy="-4" r="4" fill="#fbbf24"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Java</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#fbbf24" opacity="0.9">
+        <animate attributeName="width" from="0" to="12.0" dur="0.9s" begin="0.51s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">2.3%</text>
+    </g>
+    <g transform="translate(446, 212)">
+      <circle cx="5" cy="-4" r="4" fill="#00ff9c"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Shell</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#00ff9c" opacity="0.9">
+        <animate attributeName="width" from="0" to="12.0" dur="0.9s" begin="0.63s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">2.3%</text>
+    </g>
+</svg>
