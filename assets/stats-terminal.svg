@@ -32,7 +32,7 @@
   </text>
 
   <circle class="liveDot" cx="702" cy="18.5" r="3.5" fill="#00ff9c"/>
-  <text x="712" y="22" class="mono" font-size="10.5" fill="#64748b">sync: 2026-11-29 UTC</text>
+  <text x="712" y="22" class="mono" font-size="10.5" fill="#64748b">sync: 2026-11-30 UTC</text>
 
   <!-- Left Column: Telemetry Cards -->
   <text x="28" y="64" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">▸ GITHUB TELEMETRY</text>
@@ -40,8 +40,8 @@
   <!-- Cell 1: Public Repos -->
   <rect x="28" y="76" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
   <text x="42" y="98" class="mono label">PUBLIC REPOS</text>
-  <text x="42" y="130" class="mono num" fill="#00ff9c">7</text>
-  <text x="198" y="130" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">3 original</text>
+  <text x="42" y="130" class="mono num" fill="#00ff9c">9</text>
+  <text x="198" y="130" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">4 original</text>
 
   <!-- Cell 2: Total Stars -->
   <rect x="224" y="76" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
@@ -58,7 +58,7 @@
   <!-- Cell 4: Account Uptime -->
   <rect x="224" y="158" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
   <text x="238" y="180" class="mono label">GITHUB UPTIME</text>
-  <text x="238" y="212" class="mono num" fill="#c084fc">1232d</text>
+  <text x="238" y="212" class="mono num" fill="#c084fc">1234d</text>
   <text x="394" y="212" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">since 2023</text>
 
   <!-- Center Vertical Divider -->
@@ -67,48 +67,48 @@
   <!-- Right Column: Top Languages -->
   <text x="446" y="64" class="mono" font-size="11.5" font-weight="700" fill="#00ff9c">▸ TOP LANGUAGES (ORIGINAL REPOS)</text>
     <g transform="translate(446, 100)">
-      <circle cx="5" cy="-4" r="4" fill="#f05138"/>
-      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Swift</text>
-      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
-      <rect x="102" y="-11" width="188.2" height="12" rx="6" fill="#f05138" opacity="0.9">
-        <animate attributeName="width" from="0" to="188.2" dur="0.9s" begin="0.15s" fill="freeze"/>
-      </rect>
-      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">78.4%</text>
-    </g>
-    <g transform="translate(446, 128)">
-      <circle cx="5" cy="-4" r="4" fill="#38bdf8"/>
-      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Python</text>
-      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
-      <rect x="102" y="-11" width="27.6" height="12" rx="6" fill="#38bdf8" opacity="0.9">
-        <animate attributeName="width" from="0" to="27.6" dur="0.9s" begin="0.27s" fill="freeze"/>
-      </rect>
-      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">11.5%</text>
-    </g>
-    <g transform="translate(446, 156)">
       <circle cx="5" cy="-4" r="4" fill="#a78bfa"/>
       <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">C</text>
       <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
-      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#a78bfa" opacity="0.9">
-        <animate attributeName="width" from="0" to="12.0" dur="0.9s" begin="0.39s" fill="freeze"/>
+      <rect x="102" y="-11" width="139.4" height="12" rx="6" fill="#a78bfa" opacity="0.9">
+        <animate attributeName="width" from="0" to="139.4" dur="0.9s" begin="0.15s" fill="freeze"/>
       </rect>
-      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">5.0%</text>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">58.1%</text>
     </g>
-    <g transform="translate(446, 184)">
+    <g transform="translate(446, 128)">
+      <circle cx="5" cy="-4" r="4" fill="#f472b6"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">C++</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="38.9" height="12" rx="6" fill="#f472b6" opacity="0.9">
+        <animate attributeName="width" from="0" to="38.9" dur="0.9s" begin="0.27s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">16.2%</text>
+    </g>
+    <g transform="translate(446, 156)">
       <circle cx="5" cy="-4" r="4" fill="#fbbf24"/>
       <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Java</text>
       <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
-      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#fbbf24" opacity="0.9">
-        <animate attributeName="width" from="0" to="12.0" dur="0.9s" begin="0.51s" fill="freeze"/>
+      <rect x="102" y="-11" width="37.4" height="12" rx="6" fill="#fbbf24" opacity="0.9">
+        <animate attributeName="width" from="0" to="37.4" dur="0.9s" begin="0.39s" fill="freeze"/>
       </rect>
-      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">2.3%</text>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">15.6%</text>
+    </g>
+    <g transform="translate(446, 184)">
+      <circle cx="5" cy="-4" r="4" fill="#38bdf8"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Kotlin</text>
+      <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
+      <rect x="102" y="-11" width="13.7" height="12" rx="6" fill="#38bdf8" opacity="0.9">
+        <animate attributeName="width" from="0" to="13.7" dur="0.9s" begin="0.51s" fill="freeze"/>
+      </rect>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">5.7%</text>
     </g>
     <g transform="translate(446, 212)">
-      <circle cx="5" cy="-4" r="4" fill="#00ff9c"/>
-      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Shell</text>
+      <circle cx="5" cy="-4" r="4" fill="#f05138"/>
+      <text x="16" y="0" class="mono" font-size="12" font-weight="600" fill="#e6edf3">Swift</text>
       <rect x="102" y="-11" width="240" height="12" rx="6" fill="#151e2e"/>
-      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#00ff9c" opacity="0.9">
+      <rect x="102" y="-11" width="12.0" height="12" rx="6" fill="#f05138" opacity="0.9">
         <animate attributeName="width" from="0" to="12.0" dur="0.9s" begin="0.63s" fill="freeze"/>
       </rect>
-      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">2.3%</text>
+      <text x="388" y="0" text-anchor="end" class="mono" font-size="11.5" fill="#94a3b8">3.1%</text>
     </g>
 </svg>
