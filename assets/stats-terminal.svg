@@ -32,7 +32,7 @@
   </text>
 
   <circle class="liveDot" cx="702" cy="18.5" r="3.5" fill="#00ff9c"/>
-  <text x="712" y="22" class="mono" font-size="10.5" fill="#64748b">sync: 2026-12-07 UTC</text>
+  <text x="712" y="22" class="mono" font-size="10.5" fill="#64748b">sync: 2026-12-08 UTC</text>
 
   <!-- Left Column: Telemetry Cards -->
   <text x="28" y="64" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">▸ GITHUB TELEMETRY</text>
@@ -58,7 +58,7 @@
   <!-- Cell 4: Account Uptime -->
   <rect x="224" y="158" width="184" height="70" rx="10" fill="#0f1726" stroke="#1e293b"/>
   <text x="238" y="180" class="mono label">GITHUB UPTIME</text>
-  <text x="238" y="212" class="mono num" fill="#c084fc">1241d</text>
+  <text x="238" y="212" class="mono num" fill="#c084fc">1242d</text>
   <text x="394" y="212" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">since 2023</text>
 
   <!-- Center Vertical Divider -->
